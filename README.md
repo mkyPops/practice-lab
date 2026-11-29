@@ -112,6 +112,7 @@ I review new entries as they land and expand the ones worth building on further.
 - [Redis pub/sub message broker](backend/python/redis_pub_sub.py) — A publisher and subscriber using Redis channels with connection pooling and error recovery on disconnect.
 - [minimal gRPC server](backend/go/grpc_server.go) — A gRPC server with a simple service definition, unary RPC handler, and graceful shutdown.
 - [request validation with Zod](backend/typescript/zod_validation.ts) — Reusable Zod schemas for API request bodies with typed error messages and safe parse helpers.
+- [FastAPI JWT authentication dependency](backend/python/fastapi_auth.py) — A FastAPI dependency that validates a JWT bearer token and injects the current user into route handlers.
 <!-- AUTO-GENERATED-INDEX-END -->
 
 ## Layout

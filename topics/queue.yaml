@@ -422,7 +422,7 @@
   brief: Reusable Zod schemas for API request bodies with typed error messages and
     safe parse helpers.
 - id: py-fastapi-auth
-  status: pending
+  status: done
   language: python
   path: backend/python/fastapi_auth.py
   title: FastAPI JWT authentication dependency
