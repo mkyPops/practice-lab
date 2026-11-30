@@ -429,7 +429,7 @@
   brief: A FastAPI dependency that validates a JWT bearer token and injects the current
     user into route handlers.
 - id: java-observer-pattern
-  status: pending
+  status: done
   language: java
   path: algorithms/java/ObserverPattern.java
   title: observer pattern implementation

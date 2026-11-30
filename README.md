@@ -113,6 +113,7 @@ I review new entries as they land and expand the ones worth building on further.
 - [minimal gRPC server](backend/go/grpc_server.go) — A gRPC server with a simple service definition, unary RPC handler, and graceful shutdown.
 - [request validation with Zod](backend/typescript/zod_validation.ts) — Reusable Zod schemas for API request bodies with typed error messages and safe parse helpers.
 - [FastAPI JWT authentication dependency](backend/python/fastapi_auth.py) — A FastAPI dependency that validates a JWT bearer token and injects the current user into route handlers.
+- [observer pattern implementation](algorithms/java/ObserverPattern.java) — A generic Observer pattern with typed events, multiple subscribers, and unsubscribe support.
 <!-- AUTO-GENERATED-INDEX-END -->
 
 ## Layout
