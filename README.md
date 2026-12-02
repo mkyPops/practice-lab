@@ -114,6 +114,7 @@ I review new entries as they land and expand the ones worth building on further.
 - [request validation with Zod](backend/typescript/zod_validation.ts) — Reusable Zod schemas for API request bodies with typed error messages and safe parse helpers.
 - [FastAPI JWT authentication dependency](backend/python/fastapi_auth.py) — A FastAPI dependency that validates a JWT bearer token and injects the current user into route handlers.
 - [observer pattern implementation](algorithms/java/ObserverPattern.java) — A generic Observer pattern with typed events, multiple subscribers, and unsubscribe support.
+- [smart pointer patterns](algorithms/cpp/smart_pointer_demo.cpp) — Demonstration of unique_ptr, shared_ptr, and weak_ptr with ownership transfer and cycle prevention.
 <!-- AUTO-GENERATED-INDEX-END -->
 
 ## Layout

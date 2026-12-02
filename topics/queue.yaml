@@ -436,7 +436,7 @@
   brief: A generic Observer pattern with typed events, multiple subscribers, and unsubscribe
     support.
 - id: cpp-smart-pointers
-  status: pending
+  status: done
   language: cpp
   path: algorithms/cpp/smart_pointer_demo.cpp
   title: smart pointer patterns
