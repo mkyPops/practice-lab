@@ -115,6 +115,7 @@ I review new entries as they land and expand the ones worth building on further.
 - [FastAPI JWT authentication dependency](backend/python/fastapi_auth.py) — A FastAPI dependency that validates a JWT bearer token and injects the current user into route handlers.
 - [observer pattern implementation](algorithms/java/ObserverPattern.java) — A generic Observer pattern with typed events, multiple subscribers, and unsubscribe support.
 - [smart pointer patterns](algorithms/cpp/smart_pointer_demo.cpp) — Demonstration of unique_ptr, shared_ptr, and weak_ptr with ownership transfer and cycle prevention.
+- [Playwright BDD step definitions](qa-automation/python/playwright_bdd_steps.py) — Pytest-BDD step definitions for a login and checkout flow using Playwright with fixture injection.
 <!-- AUTO-GENERATED-INDEX-END -->
 
 ## Layout

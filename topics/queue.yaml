@@ -443,7 +443,7 @@
   brief: Demonstration of unique_ptr, shared_ptr, and weak_ptr with ownership transfer
     and cycle prevention.
 - id: py-playwright-bdd
-  status: pending
+  status: done
   language: python
   path: qa-automation/python/playwright_bdd_steps.py
   title: Playwright BDD step definitions
