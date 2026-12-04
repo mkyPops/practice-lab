@@ -450,7 +450,7 @@
   brief: Pytest-BDD step definitions for a login and checkout flow using Playwright
     with fixture injection.
 - id: go-circuit-breaker
-  status: pending
+  status: done
   language: go
   path: backend/go/circuit_breaker.go
   title: circuit breaker for HTTP calls

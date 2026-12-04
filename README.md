@@ -116,6 +116,7 @@ I review new entries as they land and expand the ones worth building on further.
 - [observer pattern implementation](algorithms/java/ObserverPattern.java) — A generic Observer pattern with typed events, multiple subscribers, and unsubscribe support.
 - [smart pointer patterns](algorithms/cpp/smart_pointer_demo.cpp) — Demonstration of unique_ptr, shared_ptr, and weak_ptr with ownership transfer and cycle prevention.
 - [Playwright BDD step definitions](qa-automation/python/playwright_bdd_steps.py) — Pytest-BDD step definitions for a login and checkout flow using Playwright with fixture injection.
+- [circuit breaker for HTTP calls](backend/go/circuit_breaker.go) — A circuit breaker wrapping an HTTP client with configurable failure threshold, timeout, and half-open retry.
 <!-- AUTO-GENERATED-INDEX-END -->
 
 ## Layout
