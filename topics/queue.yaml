@@ -457,7 +457,7 @@
   brief: A circuit breaker wrapping an HTTP client with configurable failure threshold,
     timeout, and half-open retry.
 - id: ts-api-mock-server
-  status: pending
+  status: done
   language: typescript
   path: qa-automation/typescript/api_mock_server.ts
   title: lightweight API mock server
