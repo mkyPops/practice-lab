@@ -118,6 +118,7 @@ I review new entries as they land and expand the ones worth building on further.
 - [Playwright BDD step definitions](qa-automation/python/playwright_bdd_steps.py) — Pytest-BDD step definitions for a login and checkout flow using Playwright with fixture injection.
 - [circuit breaker for HTTP calls](backend/go/circuit_breaker.go) — A circuit breaker wrapping an HTTP client with configurable failure threshold, timeout, and half-open retry.
 - [lightweight API mock server](qa-automation/typescript/api_mock_server.ts) — A minimal Express mock server for QA testing that records requests and returns configurable fixture responses.
+- [composable data transformation pipeline](algorithms/python/data_pipeline.py) — A pipeline builder where each stage is a pure function and stages chain together with a simple compose helper.
 <!-- AUTO-GENERATED-INDEX-END -->
 
 ## Layout

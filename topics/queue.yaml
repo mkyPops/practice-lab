@@ -464,7 +464,7 @@
   brief: A minimal Express mock server for QA testing that records requests and returns
     configurable fixture responses.
 - id: py-data-pipeline
-  status: pending
+  status: done
   language: python
   path: algorithms/python/data_pipeline.py
   title: composable data transformation pipeline
