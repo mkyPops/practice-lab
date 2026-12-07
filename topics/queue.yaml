@@ -471,7 +471,7 @@
   brief: A pipeline builder where each stage is a pure function and stages chain together
     with a simple compose helper.
 - id: java-connection-pool
-  status: pending
+  status: done
   language: java
   path: backend/java/ConnectionPool.java
   title: generic connection pool

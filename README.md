@@ -119,6 +119,7 @@ I review new entries as they land and expand the ones worth building on further.
 - [circuit breaker for HTTP calls](backend/go/circuit_breaker.go) — A circuit breaker wrapping an HTTP client with configurable failure threshold, timeout, and half-open retry.
 - [lightweight API mock server](qa-automation/typescript/api_mock_server.ts) — A minimal Express mock server for QA testing that records requests and returns configurable fixture responses.
 - [composable data transformation pipeline](algorithms/python/data_pipeline.py) — A pipeline builder where each stage is a pure function and stages chain together with a simple compose helper.
+- [generic connection pool](backend/java/ConnectionPool.java) — A bounded blocking connection pool with acquire timeout, release, and health-check eviction of stale connections.
 <!-- AUTO-GENERATED-INDEX-END -->
 
 ## Layout
