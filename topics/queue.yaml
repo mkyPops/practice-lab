@@ -478,7 +478,7 @@
   brief: A bounded blocking connection pool with acquire timeout, release, and health-check
     eviction of stale connections.
 - id: cpp-thread-pool
-  status: pending
+  status: done
   language: cpp
   path: backend/cpp/thread_pool.cpp
   title: thread pool with task queue

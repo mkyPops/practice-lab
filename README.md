@@ -120,6 +120,7 @@ I review new entries as they land and expand the ones worth building on further.
 - [lightweight API mock server](qa-automation/typescript/api_mock_server.ts) — A minimal Express mock server for QA testing that records requests and returns configurable fixture responses.
 - [composable data transformation pipeline](algorithms/python/data_pipeline.py) — A pipeline builder where each stage is a pure function and stages chain together with a simple compose helper.
 - [generic connection pool](backend/java/ConnectionPool.java) — A bounded blocking connection pool with acquire timeout, release, and health-check eviction of stale connections.
+- [thread pool with task queue](backend/cpp/thread_pool.cpp) — A fixed-size thread pool pulling tasks from a queue with graceful shutdown and join on destruction.
 <!-- AUTO-GENERATED-INDEX-END -->
 
 ## Layout
