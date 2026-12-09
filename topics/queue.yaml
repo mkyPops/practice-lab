@@ -485,7 +485,7 @@
   brief: A fixed-size thread pool pulling tasks from a queue with graceful shutdown
     and join on destruction.
 - id: py-graphql-client
-  status: pending
+  status: done
   language: python
   path: backend/python/graphql_client.py
   title: async GraphQL client
