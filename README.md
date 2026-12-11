@@ -122,6 +122,7 @@ I review new entries as they land and expand the ones worth building on further.
 - [generic connection pool](backend/java/ConnectionPool.java) — A bounded blocking connection pool with acquire timeout, release, and health-check eviction of stale connections.
 - [thread pool with task queue](backend/cpp/thread_pool.cpp) — A fixed-size thread pool pulling tasks from a queue with graceful shutdown and join on destruction.
 - [async GraphQL client](backend/python/graphql_client.py) — An async GraphQL client using httpx with query batching, variable injection, and structured error parsing.
+- [in-process task scheduler](backend/go/task_scheduler.go) — A cron-style in-process scheduler supporting one-shot and recurring tasks with context-based cancellation.
 <!-- AUTO-GENERATED-INDEX-END -->
 
 ## Layout

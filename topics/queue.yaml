@@ -492,7 +492,7 @@
   brief: An async GraphQL client using httpx with query batching, variable injection,
     and structured error parsing.
 - id: go-task-scheduler
-  status: pending
+  status: done
   language: go
   path: backend/go/task_scheduler.go
   title: in-process task scheduler
