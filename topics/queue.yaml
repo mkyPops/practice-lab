@@ -499,7 +499,7 @@
   brief: A cron-style in-process scheduler supporting one-shot and recurring tasks
     with context-based cancellation.
 - id: ts-openapi-client
-  status: pending
+  status: done
   language: typescript
   path: backend/typescript/openapi_client.ts
   title: typed OpenAPI client wrapper
