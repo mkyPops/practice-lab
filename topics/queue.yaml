@@ -506,7 +506,7 @@
   brief: A typed fetch wrapper with per-operation request and response validation
     and structured error handling.
 - id: py-property-tests
-  status: pending
+  status: done
   language: python
   path: qa-automation/python/hypothesis_tests.py
   title: property-based tests with Hypothesis

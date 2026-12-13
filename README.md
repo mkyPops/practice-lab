@@ -124,6 +124,7 @@ I review new entries as they land and expand the ones worth building on further.
 - [async GraphQL client](backend/python/graphql_client.py) — An async GraphQL client using httpx with query batching, variable injection, and structured error parsing.
 - [in-process task scheduler](backend/go/task_scheduler.go) — A cron-style in-process scheduler supporting one-shot and recurring tasks with context-based cancellation.
 - [typed OpenAPI client wrapper](backend/typescript/openapi_client.ts) — A typed fetch wrapper with per-operation request and response validation and structured error handling.
+- [property-based tests with Hypothesis](qa-automation/python/hypothesis_tests.py) — Property-based tests for a sorting function, a parser, and a data transformer using Hypothesis strategies.
 <!-- AUTO-GENERATED-INDEX-END -->
 
 ## Layout
