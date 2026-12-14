@@ -513,7 +513,7 @@
   brief: Property-based tests for a sorting function, a parser, and a data transformer
     using Hypothesis strategies.
 - id: java-retry-template
-  status: pending
+  status: done
   language: java
   path: backend/java/RetryTemplate.java
   title: retry template with backoff policy
