@@ -520,7 +520,7 @@
   brief: A generic retry template executing a callable with configurable attempts,
     exponential backoff, and exception filters.
 - id: go-event-bus
-  status: pending
+  status: done
   language: go
   path: backend/go/event_bus.go
   title: in-process event bus
