@@ -527,7 +527,7 @@
   brief: A typed event bus with subscribe, publish, and unsubscribe using goroutines
     for async fan-out delivery.
 - id: ts-feature-flags
-  status: pending
+  status: done
   language: typescript
   path: backend/typescript/feature_flags.ts
   title: feature flag client

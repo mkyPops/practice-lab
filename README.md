@@ -127,6 +127,7 @@ I review new entries as they land and expand the ones worth building on further.
 - [property-based tests with Hypothesis](qa-automation/python/hypothesis_tests.py) — Property-based tests for a sorting function, a parser, and a data transformer using Hypothesis strategies.
 - [retry template with backoff policy](backend/java/RetryTemplate.java) — A generic retry template executing a callable with configurable attempts, exponential backoff, and exception filters.
 - [in-process event bus](backend/go/event_bus.go) — A typed event bus with subscribe, publish, and unsubscribe using goroutines for async fan-out delivery.
+- [feature flag client](backend/typescript/feature_flags.ts) — A simple feature flag client with local config, percentage rollout, and per-user override support.
 <!-- AUTO-GENERATED-INDEX-END -->
 
 ## Layout
