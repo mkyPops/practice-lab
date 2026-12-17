@@ -541,7 +541,7 @@
   brief: An async task queue using asyncio.Queue with worker coroutines, backpressure,
     and graceful drain on shutdown.
 - id: cpp-memory-pool
-  status: pending
+  status: done
   language: cpp
   path: data-structures/cpp/memory_pool.cpp
   title: fixed-size memory pool allocator

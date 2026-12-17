@@ -129,6 +129,7 @@ I review new entries as they land and expand the ones worth building on further.
 - [in-process event bus](backend/go/event_bus.go) — A typed event bus with subscribe, publish, and unsubscribe using goroutines for async fan-out delivery.
 - [feature flag client](backend/typescript/feature_flags.ts) — A simple feature flag client with local config, percentage rollout, and per-user override support.
 - [async task queue with asyncio](backend/python/async_task_queue.py) — An async task queue using asyncio.Queue with worker coroutines, backpressure, and graceful drain on shutdown.
+- [fixed-size memory pool allocator](data-structures/cpp/memory_pool.cpp) — A memory pool pre-allocating fixed-size blocks to avoid heap fragmentation for high-frequency allocations.
 <!-- AUTO-GENERATED-INDEX-END -->
 
 ## Layout
