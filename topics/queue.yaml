@@ -548,7 +548,7 @@
   brief: A memory pool pre-allocating fixed-size blocks to avoid heap fragmentation
     for high-frequency allocations.
 - id: py-load-test
-  status: pending
+  status: done
   language: python
   path: qa-automation/python/locust_load_test.py
   title: Locust load test script

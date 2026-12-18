@@ -130,6 +130,7 @@ I review new entries as they land and expand the ones worth building on further.
 - [feature flag client](backend/typescript/feature_flags.ts) — A simple feature flag client with local config, percentage rollout, and per-user override support.
 - [async task queue with asyncio](backend/python/async_task_queue.py) — An async task queue using asyncio.Queue with worker coroutines, backpressure, and graceful drain on shutdown.
 - [fixed-size memory pool allocator](data-structures/cpp/memory_pool.cpp) — A memory pool pre-allocating fixed-size blocks to avoid heap fragmentation for high-frequency allocations.
+- [Locust load test script](qa-automation/python/locust_load_test.py) — A Locust load test for a REST API with realistic user behaviour, ramp-up, and custom response time assertions.
 <!-- AUTO-GENERATED-INDEX-END -->
 
 ## Layout
