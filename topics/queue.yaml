@@ -555,7 +555,7 @@
   brief: A Locust load test for a REST API with realistic user behaviour, ramp-up,
     and custom response time assertions.
 - id: go-metrics-collector
-  status: pending
+  status: done
   language: go
   path: backend/go/metrics_collector.go
   title: Prometheus metrics collector
