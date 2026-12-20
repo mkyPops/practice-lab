@@ -562,7 +562,7 @@
   brief: A Prometheus metrics setup exposing request count, latency histogram, and
     in-flight gauge via an HTTP endpoint.
 - id: ts-network-intercept
-  status: pending
+  status: done
   language: typescript
   path: qa-automation/typescript/playwright_network_intercept.ts
   title: Playwright network interception helper
