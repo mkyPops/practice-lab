@@ -569,7 +569,7 @@
   brief: A helper that stubs API calls in Playwright tests with fixture responses
     and asserts on call count and payload.
 - id: py-django-signals
-  status: pending
+  status: done
   language: python
   path: backend/python/django_signals.py
   title: Django signals for audit logging
