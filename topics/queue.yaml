@@ -576,7 +576,7 @@
   brief: Django post_save and post_delete signal handlers that write an audit log
     entry for any registered model.
 - id: java-event-sourcing
-  status: pending
+  status: done
   language: java
   path: backend/java/EventStore.java
   title: simple event store
