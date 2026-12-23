@@ -583,7 +583,7 @@
   brief: An append-only in-memory event store with replay, snapshot, and aggregate
     reconstitution support.
 - id: go-zero-downtime
-  status: pending
+  status: done
   language: go
   path: backend/go/zero_downtime_deploy.go
   title: zero-downtime deployment helper

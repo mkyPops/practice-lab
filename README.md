@@ -135,6 +135,7 @@ I review new entries as they land and expand the ones worth building on further.
 - [Playwright network interception helper](qa-automation/typescript/playwright_network_intercept.ts) — A helper that stubs API calls in Playwright tests with fixture responses and asserts on call count and payload.
 - [Django signals for audit logging](backend/python/django_signals.py) — Django post_save and post_delete signal handlers that write an audit log entry for any registered model.
 - [simple event store](backend/java/EventStore.java) — An append-only in-memory event store with replay, snapshot, and aggregate reconstitution support.
+- [zero-downtime deployment helper](backend/go/zero_downtime_deploy.go) — A server that accepts new connections on a fresh listener while draining old connections for seamless redeployment.
 <!-- AUTO-GENERATED-INDEX-END -->
 
 ## Layout
