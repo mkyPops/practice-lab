@@ -136,6 +136,7 @@ I review new entries as they land and expand the ones worth building on further.
 - [Django signals for audit logging](backend/python/django_signals.py) — Django post_save and post_delete signal handlers that write an audit log entry for any registered model.
 - [simple event store](backend/java/EventStore.java) — An append-only in-memory event store with replay, snapshot, and aggregate reconstitution support.
 - [zero-downtime deployment helper](backend/go/zero_downtime_deploy.go) — A server that accepts new connections on a fresh listener while draining old connections for seamless redeployment.
+- [custom Playwright test reporter](qa-automation/typescript/custom_playwright_reporter.ts) — A custom Playwright reporter outputting a structured JSON summary with pass/fail counts and failed test details.
 <!-- AUTO-GENERATED-INDEX-END -->
 
 ## Layout

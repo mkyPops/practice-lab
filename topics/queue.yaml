@@ -590,7 +590,7 @@
   brief: A server that accepts new connections on a fresh listener while draining
     old connections for seamless redeployment.
 - id: ts-test-reporter
-  status: pending
+  status: done
   language: typescript
   path: qa-automation/typescript/custom_playwright_reporter.ts
   title: custom Playwright test reporter
