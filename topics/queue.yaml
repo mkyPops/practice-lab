@@ -597,7 +597,7 @@
   brief: A custom Playwright reporter outputting a structured JSON summary with pass/fail
     counts and failed test details.
 - id: py-schema-migration-validator
-  status: pending
+  status: done
   language: python
   path: qa-automation/python/schema_migration_validator.py
   title: database schema migration validator

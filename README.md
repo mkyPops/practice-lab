@@ -137,6 +137,7 @@ I review new entries as they land and expand the ones worth building on further.
 - [simple event store](backend/java/EventStore.java) — An append-only in-memory event store with replay, snapshot, and aggregate reconstitution support.
 - [zero-downtime deployment helper](backend/go/zero_downtime_deploy.go) — A server that accepts new connections on a fresh listener while draining old connections for seamless redeployment.
 - [custom Playwright test reporter](qa-automation/typescript/custom_playwright_reporter.ts) — A custom Playwright reporter outputting a structured JSON summary with pass/fail counts and failed test details.
+- [database schema migration validator](qa-automation/python/schema_migration_validator.py) — A script that connects to two database environments and diffs their schemas to catch missing columns or indexes.
 <!-- AUTO-GENERATED-INDEX-END -->
 
 ## Layout
